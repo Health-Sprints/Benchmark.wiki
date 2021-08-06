@@ -6,7 +6,11 @@ Process: Raquel is lead tester; Simon repeats issue tests, answers questions, re
 
 1. We are not getting footnotes to appear in the Vivlio rendering.
 
-* Fidus example where footnotes show in PDF generation
+Test 1. Fidus example where footnotes show in PDF generation.
+
+Tried all styles and many citation styles.
+
+Footnotes work, but first footntes has text 'get text'.
 
 What doc style, what citation style?
 
