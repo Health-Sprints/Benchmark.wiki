@@ -24,6 +24,8 @@ Version 2.8 and 2.4
 
 File: PDF, Zip dir
 
+Next steps: Get JW to get Fidus to wor better; repeat: report.
+
 
 
 
