@@ -16,6 +16,16 @@ What doc style, what citation style?
 
 Prefered style: ? doc style; citation style is CMS 17 Author date. (citeria is something taht works - so might change these)
 
+Using Vivliostyle
+
+Book style and Citation style: Pcocip and CMS.
+
+Version 2.8 and 2.4
+
+File: PDF, Zip dir
+
+
+
 
 
 
